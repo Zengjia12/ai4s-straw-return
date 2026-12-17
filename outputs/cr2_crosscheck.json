@@ -1,0 +1,7 @@
+{
+  "python_beta_percent": 8.926225133009602,
+  "python_se_log": 0.03618621443985634,
+  "reference_beta_percent": 8.92624753977485,
+  "reference_se_log": 0.0362,
+  "note": "beta and CR2 SE reproduced; Satterthwaite df not re-implemented"
+}

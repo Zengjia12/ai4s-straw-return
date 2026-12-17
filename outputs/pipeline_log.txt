@@ -1,0 +1,108 @@
+YIELD INPUT: rows=9 experiments=9
+SOC   INPUT: rows=5 experiments=5
+
+=== YIELD: MAIN (DL), REML, FE ===
+Yield DL (9 experiments)                         k=9   +8.6259% ( +2.1308, +15.5341)  p=0.008533  tau2=0.0050733  I2=68.6533  Q=25.5210
+Yield REML                                       k=9   +8.9262% ( +1.4167, +16.9918)  p=0.018978  tau2=0.0078090  I2=77.1227  Q=25.5210
+Yield FE                                         k=9   +4.9161% ( +2.1164,  +7.7925)  p=0.000506  tau2=0.0000000  I2=68.6533  Q=25.5210
+Higgins I2 = 68.6533%  H2 = 3.1901
+95% prediction interval (t, df = 8): -9.2276% to +29.9910%
+
+=== YIELD: WEIGHTS (DL) ===
+  Renshou           +46.58%  weight  9.14%
+  Yanting-2005       +2.12%  weight 15.47%
+  Zhongjiang-2y      +6.33%  weight 14.00%
+  Yanting-2002       +3.62%  weight  7.68%
+  Zhongxian          +0.02%  weight  7.52%
+  Beibei-266         +2.14%  weight 18.26%
+  SWU               +14.94%  weight 12.20%
+  Ziyang             +8.11%  weight 11.75%
+  Yanting-2018       +8.36%  weight  3.98%
+
+=== YIELD: Q CONTRIBUTION (FE weights) ===
+  Renshou          Qi=19.4351  share=76.15%
+  Yanting-2005     Qi=0.5516  share= 2.16%
+  Zhongjiang-2y    Qi=0.0892  share= 0.35%
+  Yanting-2002     Qi=0.0198  share= 0.08%
+  Zhongxian        Qi=0.2826  share= 1.11%
+  Beibei-266       Qi=2.0790  share= 8.15%
+  SWU              Qi=2.7426  share=10.75%
+  Ziyang           Qi=0.2683  share= 1.05%
+  Yanting-2018     Qi=0.0527  share= 0.21%
+sum Qi = 25.5210  QE = 25.5210
+
+=== YIELD: LEAVE-ONE-OUT (DL) ===
+Yield LOO drop Renshou                           k=8   +3.7219% ( +0.9078,  +6.6146)  p=0.009218  tau2=0.0000000  I2=0.0000  Q=5.4206
+Yield LOO drop Yanting-2005                      k=8  +10.0774% ( +2.1482, +18.6220)  p=0.011829  tau2=0.0070869  I2=71.8611  Q=24.8766
+Yield LOO drop Zhongjiang-2y                     k=8   +9.2147% ( +1.5983, +17.4019)  p=0.016853  tau2=0.0065424  I2=72.4652  Q=25.4223
+Yield LOO drop Yanting-2002                      k=8   +9.1533% ( +2.1310, +16.6583)  p=0.009838  tau2=0.0056337  I2=72.5498  Q=25.5007
+Yield LOO drop Zhongxian                         k=8   +9.4508% ( +2.4532, +16.9264)  p=0.007386  tau2=0.0055424  I2=72.2570  Q=25.2316
+Yield LOO drop Beibei-266                        k=8  +10.2762% ( +2.1663, +19.0299)  p=0.012078  tau2=0.0073088  I2=66.5019  Q=20.8967
+Yield LOO drop SWU                               k=8   +7.7899% ( +0.8912, +15.1603)  p=0.026224  tau2=0.0051537  I2=69.0195  Q=22.5949
+Yield LOO drop Ziyang                            k=8   +8.8322% ( +1.5534, +16.6327)  p=0.016556  tau2=0.0059500  I2=72.2624  Q=25.2365
+Yield LOO drop Yanting-2018                      k=8   +8.6959% ( +1.9086, +15.9353)  p=0.011256  tau2=0.0054540  I2=72.5143  Q=25.4677
+
+=== YIELD: PLACEMENT (REML, Yanting-2018 excluded: mixed) ===
+null tau2=0.0087282  residual tau2=0.0064002  R2=26.6717%  QM=4.091424  df=2  p=0.129288
+3-class Buried       fitted = +5.8653%  CI (-3.5544, +16.2050)  k=4
+3-class Incorporated fitted = +2.6455%  CI (-10.6437, +17.9111)  k=2
+3-class Mulch        fitted = +23.8004%  CI (+7.1789, +42.9996)  k=2
+2-class null tau2=0.0087282  residual tau2=0.0045035  QM=4.693784  df=1  p=0.030272
+2-class NonMulch     fitted = +4.8122%  CI (-2.1014, +12.2141)  k=6
+2-class Mulch        fitted = +23.3685%  CI (+8.2507, +40.5975)  k=2
+
+=== YIELD: SENSITIVITIES ===
+Yield all variances x3                           k=9   +5.4512% ( +0.0963, +11.0926)  p=0.045914  tau2=0.0004404  I2=5.9598  Q=8.5070
+Yield drop Beibei-266                            k=8  +10.2762% ( +2.1663, +19.0299)  p=0.012078  tau2=0.0073088  I2=66.5019  Q=20.8967
+Yield drop Renshou                               k=8   +3.7219% ( +0.9078,  +6.6146)  p=0.009218  tau2=0.0000000  I2=0.0000  Q=5.4206
+Yield four SOC-reporting experiments             k=4  +13.2070% ( -2.4929, +31.4349)  p=0.103411  tau2=0.0189041  I2=84.0238  Q=18.7780
+Yield four slope-reported experiments            k=4   +8.7421% ( +1.7874, +16.1720)  p=0.012943  tau2=0.0000000  I2=0.0000  Q=2.1850
+
+=== YIELD: CR2 small-sample variance ===
+Python CR2: beta=+8.9262%  SE=0.0362   |   reference: beta=+8.9262%  interval (+0.0530, +18.5864)
+
+############ SOC (total carbon only, k = 5) ############
+SOC DL (5 experiments, total carbon)             k=5  +28.7387% (+16.3442, +42.4537)  p=0.000001  tau2=0.0101692  I2=86.6545  Q=29.9726
+SOC REML                                         k=5  +28.7292% (+16.4329, +42.3240)  p=0.000001  tau2=0.0099671  I2=86.4206  Q=29.9726
+95% prediction interval (t, df = 4): -6.0077% to +76.3299%
+
+=== SOC: WEIGHTS (DL) ===
+  Renshou           +33.27%  weight 22.29%
+  Yanting-2005      +44.83%  weight 23.57%
+  Zhongjiang-13y    +11.90%  weight 20.17%
+  Yanting-2002      +45.11%  weight  8.77%
+  Ziyang            +20.00%  weight 25.20%
+
+=== SOC: Q CONTRIBUTION (FE weights) ===
+  Renshou          Qi=1.6977  share= 5.66%
+  Yanting-2005     Qi=16.7141  share=55.76%
+  Zhongjiang-13y   Qi=4.6673  share=15.57%
+  Yanting-2002     Qi=0.9727  share= 3.25%
+  Ziyang           Qi=5.9209  share=19.75%
+sum Qi = 29.9726  QE = 29.9726
+
+=== SOC: LEAVE-ONE-OUT (DL) ===
+SOC LOO drop Renshou                             k=4  +27.6741% (+12.1287, +45.3748)  p=0.000226  tau2=0.0136593  I2=89.2921  Q=28.0167
+SOC LOO drop Yanting-2005                        k=4  +23.3490% (+13.7340, +33.7768)  p=0.000000  tau2=0.0039852  I2=66.2539  Q=8.8899
+SOC LOO drop Zhongjiang-13y                      k=4  +33.3963% (+19.0025, +49.5310)  p=0.000001  tau2=0.0103578  I2=87.9578  Q=24.9123
+SOC LOO drop Yanting-2002                        k=4  +27.2585% (+14.3127, +41.6706)  p=0.000011  tau2=0.0104555  I2=89.6510  Q=28.9883
+SOC LOO drop Ziyang                              k=4  +31.8406% (+16.6267, +49.0391)  p=0.000010  tau2=0.0114393  I2=81.4359  Q=16.1602
+
+=== SOC: SENSITIVITIES ===
+SOC all variances x3                             k=5  +28.2782% (+15.8983, +41.9805)  p=0.000002  tau2=0.0070369  I2=59.9635  Q=9.9909
+SOC S10 dispersion treated as SE                 k=5  +27.7060% (+16.8453, +39.5763)  p=0.000000  tau2=0.0068865  I2=76.5312  Q=17.0439
+
+=== VERIFICATION vs author reference (R/metafor) ===
+{
+  "n_reference_rows": 32,
+  "n_reproduced_rows": 32,
+  "counts": {
+    "PASS": 202,
+    "WARN": 0,
+    "FAIL": 0,
+    "REF_ONLY": 1
+  },
+  "worst_failures": []
+}
+
+Wrote outputs/results_python.csv, outputs/verification*.csv/json, outputs/derived_metrics.json

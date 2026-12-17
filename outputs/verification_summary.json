@@ -1,0 +1,11 @@
+{
+  "n_reference_rows": 32,
+  "n_reproduced_rows": 32,
+  "counts": {
+    "PASS": 202,
+    "WARN": 0,
+    "FAIL": 0,
+    "REF_ONLY": 1
+  },
+  "worst_failures": []
+}

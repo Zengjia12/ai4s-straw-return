@@ -1,0 +1,36 @@
+name: Verify reproduction
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: python -m pip install numpy pandas scipy matplotlib
+
+      - name: Re-run meta-analysis and numeric verification
+        run: python analysis/pipeline.py
+
+      - name: Assert zero FAIL against the author's reference output
+        run: |
+          python - <<'PY'
+          import json, sys
+          s = json.load(open("outputs/verification_summary.json", encoding="utf-8"))
+          print(json.dumps(s, ensure_ascii=False, indent=2))
+          assert s["counts"]["FAIL"] == 0, "numeric verification failed"
+          assert s["counts"]["PASS"] >= 200, "too few verified values"
+          PY
+
+      - name: Regenerate figures (sanity check)
+        run: python analysis/figures.py
